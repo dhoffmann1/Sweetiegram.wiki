@@ -9,19 +9,19 @@ Sweetiegram lets you capture and share images of your favorite desserts with the
 * Logged in users have the ability to make posts, like, and make comments on other users' posts.
 
 
-Posts
+## Posts
 
 * Logged in users can post images which will appear on their profile pages, as well as the photo feed. 
 
-Likes
+## Likes
 
 * Logged in users can like their own posts or the posts of the users they follow. 
 
-Commenting on posts
+## Commenting on posts
 
 * Logged in users can make comments on their own posts or the posts of the users they follow. 
 
-Following & Photo feed
+## Following & Photo feed
 
 * Logged in users have access to the photo feed which displays all the posts made by the users they follow. 
 * Logged in users are able to follow other user accounts which enables them to get new post updates on the photo feed. 
