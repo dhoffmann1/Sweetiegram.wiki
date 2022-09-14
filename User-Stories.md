@@ -10,7 +10,7 @@ As an authorized user, I want to have access to a login form
 > * I want to be able to enter my email or username, as well as my password
 > * I want to be logged in upon successful submission of the login form and be redirected to the photo feed.
 > * I want to be able to click on a button that would direct me to a create post form. I want to enter my image URL, a caption, as well as my location such as state, city, and country. 
-> * Upon submitting the post, I want to be able to update the post.
+> * After submitting the post, I want to be able to update the post.
 > * I want to be able to search for other users' accounts and follow them.
 > * I want to be able to view my followings' most recent posts on the photo feed. 
 > * I want to be able to make comments on my followings' posts and be able to update my comment. 
