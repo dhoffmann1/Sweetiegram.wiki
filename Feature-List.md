@@ -9,8 +9,6 @@ Sweetiegram lets you capture and share images of your favorite desserts with the
 * Logged in users have the ability to make posts, like, and make comments on other users' posts.
 
 
-## Full CRUD
-
 Posts
 
 * Logged in users can post images which will appear on their profile pages, as well as the photo feed. 
