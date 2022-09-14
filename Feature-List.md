@@ -27,6 +27,10 @@ Sweetiegram lets you capture and share images of your favorite desserts with the
 * Logged in users are able to follow other user accounts which enables them to get new post updates on the photo feed. 
 * Logged in users are able to access a list of all the user accounts they follow with an ability to unfollow any account they wish. 
 
+Followers
+
+* Logged in users are able to access a list of all the user accounts that follow them. 
+
 ## Bonus
 
 Bonus: direct messaging
