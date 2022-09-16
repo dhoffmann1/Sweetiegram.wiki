@@ -32,4 +32,4 @@ As an unauthorized user, I want to have access to to a sign up form to be able t
 
 
 ## Logging Out 
-As a logged-in user, I want to have an easy access to a Log Out button. 
+* As a logged-in user, I want to have an easy access to a Log Out button. 
