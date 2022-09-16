@@ -1,3 +1,9 @@
+![Sweetiegram-db-schema](https://github.com/Pepa90210/Sweetiegram/blob/main/db-schema-v1.png)
+
+
+
+
+
 ## Users
 
 | column name | data type | details               |
@@ -80,5 +86,3 @@
 
 
 ## Database Schema Design for Sweetiegram
-
-![Sweetiegram-db-schema](https://github.com/Pepa90210/Sweetiegram/blob/main/db-schema-v1.png)
