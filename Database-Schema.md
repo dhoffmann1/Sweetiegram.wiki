@@ -1,3 +1,20 @@
+## Users
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| email   | text      | not null              |
+| email       | text      | not null, unique      |
+| password    | text      | not null              |
+
+
+
+
+
+
+
+
+
 db-schema-v1.png
 
 ## Database Schema Design for Sweetiegram
