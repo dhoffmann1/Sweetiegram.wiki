@@ -16,7 +16,8 @@
 | last_name    | text      | not null              |
 | password      | text      | not null              |
 | username      | text      | not null, unique      |
-
+| bio      | text     |         |
+| profile_pic_url | text    |       | 
 
 ## Posts
 
