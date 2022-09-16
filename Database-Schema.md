@@ -78,7 +78,6 @@
 
 
 
-db-schema-v1.png
 
 ## Database Schema Design for Sweetiegram
 
