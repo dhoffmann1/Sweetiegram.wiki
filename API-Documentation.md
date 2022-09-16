@@ -189,6 +189,690 @@ user's information.
 
 
 
+### GET all Posts 
+
+Require authorization: true
+
+Request
+*Method: GET
+*URL: /api/posts
+*Body: none
+
+*Successful Response
+*Status Code: 200
+*Headers: Content-Type: application/json
+*Body: 
+
+ ```json
+    {
+      "Posts": [
+        {
+          "id": 1,
+          "post_url": “picture1.jpeg”,
+          "owner_Id": 1,
+          "caption": "I am near the ocean! ",
+	“City”: “LA”,
+	“State”: “CA”,
+	“Country”: “US”,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith",
+	“Username”: “johnsmith01”
+          }, 
+	“Comments”: [
+{
+“Id”: 2,
+“Content”: “nice picture!”,
+“Created_at”: “2021-11-19 20:39:36”,
+“User”: {
+	“Id”: 2
+“Username”: “tyang2015”,
+“Profile_pic_url”: “picture_of_me.jpeg“ 
+
+}
+ }
+]
+“numLikes”: 20
+        }
+ ]    
+    }
+```
+
+
+### GET a post by a Post’s ID
+*Require authorization: true
+*Request
+*Method: get
+*URL: /api/posts/<int:postsid>
+*Headers: 
+	 * Content-Type: application/json
+ ```json
+{
+“Body”: {
+“Id”: 1,
+“post _url”: “picture1.jpeg”,
+“owner_id”: 1,
+“City”: “LA”,
+“State”: “CA”,
+“Country”: “US”,
+“Caption”: “nice landscape!”
+“Created_at”: 2022-09-16 00:00:01
+“num_likes”: 20,
+“Comments”: [
+{
+Id: 1,
+User: {
+	Username: “tyang2015”,
+	Profile_pic_url: “picture_of_me.jpeg“ 
+}
+Content: “This is so pretty!”,
+Created_at: 2022-09-16 00:00:02
+}
+
+]
+}
+}
+```
+
+### CREATE a post
+Require authentication: true
+Require authorization: true
+
+Request
+*Method: POST
+*URL: /api/posts
+*Headers: 
+	 * Content-Type: application/json
+
+ ```json
+    {
+Body: {
+“post_url”: “picture1.jpeg”,
+“City”: “LA”,
+“State”: “CA”,
+“Country”: “US”,
+“Caption”: “nice landscape!”
+}
+}
+```
+
+Response
+Status Code: 201
+*Headers: 
+	 * Content-Type: application/json
+Body: {
+ 	"id": 1,
+          "post_url": “picture1.jpeg”,
+          "owner_Id": 1,
+          "caption": "I am near the ocean! ",
+	“City”: “LA”,
+	“State”: “CA”,
+	“Country”: “US”,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+}
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "post_url": "Image/Video upload is required",
+      }
+    }
+    ```
+
+###UPDATE a post
+Require authentication: true
+Require authorization: true
+
+Request
+*Method: PATCH
+*URL: /api/posts/<int:postsId>
+*Headers: 
+	 * Content-Type: application/json
+
+ ```json
+    {
+Body: {
+“post_url”: “picture1.jpeg”,
+“City”: “LA”,
+“State”: “CA”,
+“Country”: “US”,
+“Caption”: “nice landscape!”
+}
+}
+```
+
+Response
+Status Code: 200
+*Headers: 
+	 * Content-Type: application/json
+Body: {
+ 	"id": 1,
+          "post_url": “picture1.jpeg”,
+          "owner_Id": 1,
+          "caption": "I am near the ocean! ",
+	“City”: “LA”,
+	“State”: “CA”,
+	“Country”: “US”,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+}
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "post_url": "Image/Video upload is required",
+      }
+    }
+    ```
+* Error response: Couldn't find a Post with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Post couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+
+### DELETE a post
+Require authentication: true
+Require authorization: true
+ Request
+  * Method: DELETE
+  * URL: /api/posts/<int:postsid>
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200 
+    }
+    ```
+
+* Error response: Couldn't find a Post with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Post couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+
+## Likes
+### GET all Likes per post
+
+Require auth: true
+Require authorization: true
+
+Request
+*Method: GET
+*URL: /api/posts/<int:postsid>/likes
+*Body: none
+
+*Successful Response
+*Status Code: 200
+*Headers: Content-Type: application/json
+*Body: 
+
+ ```json
+    {
+      "num_likes": 20
+}
+```
+
+### POST a Like per post
+
+Require auth: true
+
+Request
+*Method: POST
+*URL: /api/posts/<int:post_id>/likes
+*Body: none
+```json
+{
+“Id”: 1,
+“Post_id”: 1,
+“User_id”: 1
+}
+```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully liked",
+      "statusCode": 200 
+    }
+    ```
+
+
+
+### DELETE a Like per post
+
+Require auth: true
+Require authorization: true
+
+Request
+*Method: DELETE
+*URL: /api/posts/<int:postsid>/likes
+*Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200 
+    }
+    ```
+
+
+## Comments
+
+### Get all Comments by a Post’s ID
+
+Returns all the comments that belong to a post specified by id.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/posts/<int:postsid>/comments
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+
+Note* - User is the owner of the comment
+  * Body:
+
+    ```json
+    {
+      "Comments": [
+        {
+          "id": 1,
+          "postId": 1,
+          "userId": 1,
+          "content": "The actual review",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith",
+	“username”: “johnsmith”
+          }],
+        }
+      ]
+    }
+    ```
+
+* Error response: Couldn't find a Post with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Post couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+### Create a Comment for a Post based on the Post's id
+
+Create and return a new comment for a post specified by id.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/posts/<int:postsid>/comments
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "content": "Nice pic!"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+          "id": 1,
+          "postId": 1,
+          "userId": 1,
+          "content": "Nice pic!",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith",
+“username”: “johnsmith”
+        },
+    }
+    ```
+
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "contents": "Contents text is required"
+      }
+    }
+    ```
+
+
+* Error response: Couldn't find a Post with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Post couldn't be found"
+    }
+    ```
+
+### Update a Comment
+
+Update an existing comment.
+
+* Require Authentication: true
+* Require proper authorization: Comment must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /api/posts/<int:postsid>/comments
+  * Body:
+
+    ```json
+    {
+      "content": "Ugly pic!"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+          "id": 1,
+          "postId": 1,
+          "userId": 1,
+          "content": "Ugly Pic",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+	“username”: “johnsmith”
+        },
+    }
+    ```
+
+* Error response: Couldn't find a Comment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+
+### Delete a Comment
+
+Delete an existing Comment.
+
+* Require Authentication: true
+* Require proper authorization: Comment must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/posts/<int:postsid>/comments/<int:commentsid>
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a Comment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+
+
+## Following
+
+### Get users that current user is following
+
+Returns a dictionary of the people you are following.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/user/current/following
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+
+Note* - the first ‘id’ is referring to the logged in User’s id
+  * Body:
+
+    ```json
+    {
+        {
+          "id": 1,
+          "following_users": [{
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+	“username”: “johnsmith”
+          }],
+	“count”: <count of all the following>
+        }
+    }
+    ```
+
+* Error response: Couldn't find a User with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+### Add Following
+
+Users can follow other users
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/user/<int:userId>/following
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+Note* User followers is the logged in User. User Following is the person I want to follow
+
+    ```json
+    {
+      "user_followers": 1,
+       "user_following": 2,
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        {
+          "id": 1,
+          "following_users": [{
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+	“username”: “johnsmith”
+          }],
+	“count”: <count of all the following>
+        }
+    }
+    ```
+
+* Error response: Couldn't find a User with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found"
+    }
+    ```
+
+
+
+### Delete a following
+
+Remove / Unfollow a user
+
+* Require Authentication: true
+* Require proper authorization: User must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/user/<int:userid>/following
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a User with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 
 
