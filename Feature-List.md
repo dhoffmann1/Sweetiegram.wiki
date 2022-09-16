@@ -11,10 +11,10 @@ Sweetiegram lets you capture and share images of your favorite desserts with the
 
 ## Posts
 
-*CREATE - Users can create posts.
-*READ - Users can read their own and other's posts.
-*UPDATE - Users can update their own posts.
-*DELETE - Users can delete their own posts.
+* CREATE - Users can create posts.
+* READ - Users can read their own and other's posts.
+* UPDATE - Users can update their own posts.
+* DELETE - Users can delete their own posts.
 
 ** Logged in users can post images which will appear on their profile pages, as well as the photo feed. 
 
