@@ -62,6 +62,9 @@
 | user_followers    | integer      |   not null           |
 
 
+* `user_following` references `Users` table
+* `user_followers` references `Users` table
+
 
 
 
