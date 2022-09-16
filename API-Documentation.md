@@ -283,15 +283,14 @@ Request
 	 * Content-Type: application/json
 
  ```json
-    {
+
 Body: {
-“post_url”: “picture1.jpeg”,
-“City”: “LA”,
-“State”: “CA”,
-“Country”: “US”,
-“Caption”: “nice landscape!”
-}
-}
+        “post_url”: “picture1.jpeg”,
+        “City”: “LA”,
+        “State”: “CA”,
+        “Country”: “US”,
+        “Caption”: “nice landscape!”
+      }
 ```
 
 Response
@@ -299,13 +298,13 @@ Status Code: 201
 *Headers: 
 	 * Content-Type: application/json
 Body: {
- 	"id": 1,
+ 	  "id": 1,
           "post_url": “picture1.jpeg”,
           "owner_Id": 1,
           "caption": "I am near the ocean! ",
-	“City”: “LA”,
-	“State”: “CA”,
-	“Country”: “US”,
+	  “City”: “LA”,
+	  “State”: “CA”,
+	  “Country”: “US”,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36" ,
 }
@@ -337,14 +336,14 @@ Request
 	 * Content-Type: application/json
 
  ```json
-    {
-Body: {
-“post_url”: “picture1.jpeg”,
-“City”: “LA”,
-“State”: “CA”,
-“Country”: “US”,
-“Caption”: “nice landscape!”
-}
+{
+        Body: {
+        “post_url”: “picture1.jpeg”,
+        “City”: “LA”,
+        “State”: “CA”,
+        “Country”: “US”,
+        “Caption”: “nice landscape!”
+        }
 }
 ```
 
@@ -353,13 +352,13 @@ Status Code: 200
 *Headers: 
 	 * Content-Type: application/json
 Body: {
- 	"id": 1,
+ 	  "id": 1,
           "post_url": “picture1.jpeg”,
           "owner_Id": 1,
           "caption": "I am near the ocean! ",
-	“City”: “LA”,
-	“State”: “CA”,
-	“Country”: “US”,
+	  “City”: “LA”,
+	  “State”: “CA”,
+	  “Country”: “US”,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36" ,
 }
@@ -447,7 +446,7 @@ Request
 *Body: 
 
  ```json
-    {
+{
       "num_likes": 20
 }
 ```
@@ -598,7 +597,7 @@ Create and return a new comment for a post specified by id.
             "id": 1,
             "firstName": "John",
             "lastName": "Smith",
-“username”: “johnsmith”
+            “username”: “johnsmith”
         },
     }
     ```
@@ -667,7 +666,7 @@ Update an existing comment.
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	“username”: “johnsmith”
+	    “username”: “johnsmith”
         },
     }
     ```
@@ -755,7 +754,7 @@ Note* - the first ‘id’ is referring to the logged in User’s id
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	“username”: “johnsmith”
+	    “username”: “johnsmith”
           }],
 	“count”: <count of all the following>
         }
@@ -793,7 +792,7 @@ Note* User followers is the logged in User. User Following is the person I want 
     ```json
     {
       "user_followers": 1,
-       "user_following": 2,
+      "user_following": 2,
     }
     ```
 
@@ -811,7 +810,7 @@ Note* User followers is the logged in User. User Following is the person I want 
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	“username”: “johnsmith”
+	    “username”: “johnsmith”
           }],
 	“count”: <count of all the following>
         }
