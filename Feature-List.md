@@ -16,7 +16,7 @@ Sweetiegram lets you capture and share images of your favorite desserts with the
 * UPDATE - Users can update their own posts.
 * DELETE - Users can delete their own posts.
 
-** Logged in users can post images which will appear on their profile pages, as well as the photo feed. 
+> Logged in users can post images which will appear on their profile pages, as well as the photo feed. 
 
 ## Likes
 
