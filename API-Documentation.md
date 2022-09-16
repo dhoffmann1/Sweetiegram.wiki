@@ -211,9 +211,9 @@ Request
           "post_url": “picture1.jpeg”,
           "owner_Id": 1,
           "caption": "I am near the ocean! ",
-	“City”: “LA”,
-	“State”: “CA”,
-	“Country”: “US”,
+	  “City”: “LA”,
+	  “State”: “CA”,
+	  “Country”: “US”,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36" ,
           "User": {
@@ -223,21 +223,19 @@ Request
 	“Username”: “johnsmith01”
           }, 
 	“Comments”: [
-{
-“Id”: 2,
-“Content”: “nice picture!”,
-“Created_at”: “2021-11-19 20:39:36”,
-“User”: {
+       {
+        “Id”: 2,
+        “Content”: “nice picture!”,
+        “Created_at”: “2021-11-19 20:39:36”,
+      “User”: {
 	“Id”: 2
-“Username”: “tyang2015”,
-“Profile_pic_url”: “picture_of_me.jpeg“ 
+        “Username”: “tyang2015”,
+        “Profile_pic_url”: “picture_of_me.jpeg“ 
 
-}
- }
-]
-“numLikes”: 20
-        }
- ]    
+         }
+        }]
+      “numLikes”: 20
+        }]    
     }
 ```
 
@@ -251,29 +249,26 @@ Request
 	 * Content-Type: application/json
  ```json
 {
-“Body”: {
-“Id”: 1,
-“post _url”: “picture1.jpeg”,
-“owner_id”: 1,
-“City”: “LA”,
-“State”: “CA”,
-“Country”: “US”,
-“Caption”: “nice landscape!”
-“Created_at”: 2022-09-16 00:00:01
-“num_likes”: 20,
-“Comments”: [
-{
-Id: 1,
-User: {
-	Username: “tyang2015”,
-	Profile_pic_url: “picture_of_me.jpeg“ 
-}
-Content: “This is so pretty!”,
-Created_at: 2022-09-16 00:00:02
-}
-
-]
-}
+        “Body”: {
+        “Id”: 1,
+        “post _url”: “picture1.jpeg”,
+        “owner_id”: 1,
+        “City”: “LA”,
+        “State”: “CA”,
+        “Country”: “US”,
+        “Caption”: “nice landscape!”
+        “Created_at”: 2022-09-16 00:00:01
+        “num_likes”: 20,
+        “Comments”: [{
+          Id: 1,
+          User: {
+	        Username: “tyang2015”,
+	        Profile_pic_url: “picture_of_me.jpeg“ 
+                }
+        Content: “This is so pretty!”,
+        Created_at: 2022-09-16 00:00:02
+        }]
+       }
 }
 ```
 
