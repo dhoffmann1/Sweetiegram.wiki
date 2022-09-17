@@ -306,12 +306,12 @@ user's information.
             "state": "CA",
             "country": "US",
             "caption": "nice landscape!"
-            "created_at": 2022-09-16 00:00:01
+            "created_at": "2022-09-16 00:00:01"
             "num_likes": 20,
             "Comments": [{
                   "id": 1,
                   "content": "This is so pretty!",
-                  "created_at": 2022-09-16 00:00:02
+                  "created_at": "2022-09-16 00:00:02"
                   "User": {
                         "id": 3
                         "username": "tyang2015",
@@ -598,7 +598,7 @@ Note* - User is the owner of the comment
                   "firstName": "John",
                   "lastName": "Smith",
                   "username": "johnsmith"
-            }]
+            }
       }]
     }
     ```
