@@ -847,7 +847,7 @@ Note* User followers is the logged in User. User Following is the person I want 
     ```json
     {
       "user_followers": 1,
-      "user_following": 2,
+      "user_following": 2
     }
     ```
 
