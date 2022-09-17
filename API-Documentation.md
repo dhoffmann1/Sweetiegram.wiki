@@ -813,7 +813,6 @@ Note* - the first ‘id’ is referring to the logged in User’s id
 	    "username": "johnsmith"
           }],
       "count": 55
-      }
     }
     ```
 
