@@ -189,166 +189,181 @@ user's information.
 
 ### GET user detail by user id
 
-Require authorization: true
+* Require authorization: true
 
-Request
-*Method: GET
-*URL: /api/users/<int:userid>
-*Body: none
+* Request
+  * Method: GET
+  * URL: /api/users/`<int:userid>`
+  * Body: none
 
-*Successful Response
-*Status Code: 200
-*Headers: Content-Type: application/json
-*Body: 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
 
- ```json
-    {  
-	“User”: {
-           "id": 1,
-	“Profile_pic_url”: “picture_of_me.jpeg“
-            "firstName": "John",
-            "lastName": "Smith",
-	“Username”: “johnsmith01”
-	“numPosts”: 115,
- 	“numFollowers”: 54,
-	“numFollowing”:   101,
-	"Posts": [{
-	"id": 1,
-	"post_url": “picture1.jpeg”,
-	"owner_Id": 1,
-	"caption": "I am near the ocean! ",
-	“City”: “LA”,
-	“State”: “CA”,
-	“Country”: “US”,
-	"createdAt": "2021-11-19 20:39:36",
-	"updatedAt": "2021-11-19 20:39:36",
-	“numLikes”: 44,
-	“numComments”: 12
-	}],
+    ```json
+    {
+      "User": {
+      "id": 1,
+      "Profile_pic_url": "picture_of_me.jpeg",
+      "firstName": "John",
+      "lastName": "Smith",
+      "Username": "johnsmith01"
+      "numPosts": 115,
+      "numFollowers": 54,
+      "numFollowing":   101,
+      "Posts": [{
+            "id": 1,
+            "post_url": "picture1.jpeg",
+            "owner_Id": 1,
+            "caption": "I am near the ocean!",
+            "City": "LA",
+            "State": "CA",
+            "Country": "US",
+            "createdAt": "2021-11-19 20:39:36",
+            "updatedAt": "2021-11-19 20:39:36",
+            "numLikes": 44,
+            "numComments": 12
+      }],
+      }
     }
-}
-```
+    ```
 
 
 ### GET all Posts 
 
-Require authorization: true
+* Require authorization: true
 
-Request
-*Method: GET
-*URL: /api/posts
-*Body: none
+* Request
+  * Method: GET
+  * URL: /api/posts
+  * Body: none
 
-*Successful Response
-*Status Code: 200
-*Headers: Content-Type: application/json
-*Body: 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
 
- ```json
+    ```json
     {
-      "Posts": [
-        {
-          "id": 1,
-          "post_url": “picture1.jpeg”,
-          "owner_Id": 1,
-          "caption": "I am near the ocean! ",
-	  “City”: “LA”,
-	  “State”: “CA”,
-	  “Country”: “US”,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-          "User": {
+      "Posts": [{
             "id": 1,
-            "firstName": "John",
-            "lastName": "Smith",
-	  “Username”: “johnsmith01”
-          }, 
-	  “Comments”: [
-       {
-        “Id”: 2,
-        “Content”: “nice picture!”,
-        “Created_at”: “2021-11-19 20:39:36”,
-      “User”: {
-	“Id”: 2
-        “Username”: “tyang2015”,
-        “Profile_pic_url”: “picture_of_me.jpeg“ 
-
-         }
-        }]
-      “numLikes”: 20
-        }]    
+            "post_url": "picture1.jpeg",
+            "owner_Id": 1,
+            "caption": "I am near the ocean!",
+            "City": "LA",
+            "State": "CA",
+            "Country": "US",
+            "createdAt": "2021-11-19 20:39:36",
+            "updatedAt": "2021-11-19 20:39:36",
+            "numLikes": 20,
+            "User": {
+                  "id": 1,
+                  "firstName": "John",
+                  "lastName": "Smith",
+                  "Username": "johnsmith01"
+            }, 
+            "Comments": [{
+                  "Id": 2,
+                  "Content": "nice picture!",
+                  "Created_at": "2021-11-19 20:39:36",
+                  "User": {
+                        "Id": 2,
+                        "Username": "tyang2015",
+                        "Profile_pic_url": "picture_of_me.jpeg"
+                  }
+            }]
+      }]    
     }
-```
+    ```
 
 
 ### GET a post by a Post’s ID
-*Require authorization: true
-*Request
-*Method: get
-*URL: /api/posts/<int:postsid>
-*Headers: 
+
+* Require authorization: true
+* Request
+  * Method: get
+  * URL: /api/posts/`<int:postsid>`
+  * Headers: 
 	 * Content-Type: application/json
- ```json
-{
-        “Body”: {
-        “Id”: 1,
-        “post _url”: “picture1.jpeg”,
-        “owner_id”: 1,
-        “City”: “LA”,
-        “State”: “CA”,
-        “Country”: “US”,
-        “Caption”: “nice landscape!”
-        “Created_at”: 2022-09-16 00:00:01
-        “num_likes”: 20,
-        “Comments”: [{
-          Id: 1,
-          User: {
-	        Username: “tyang2015”,
-	        Profile_pic_url: “picture_of_me.jpeg“ 
-                }
-        Content: “This is so pretty!”,
-        Created_at: 2022-09-16 00:00:02
-        }]
-       }
-}
-```
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+      "Post": {
+            "id": 1,
+            "post _url": "picture1.jpeg",
+            "owner_id": 1,
+            "city": "LA",
+            "state": "CA",
+            "country": "US",
+            "caption": "nice landscape!"
+            "created_at": 2022-09-16 00:00:01
+            "num_likes": 20,
+            "Comments": [{
+                  "id": 1,
+                  "content": "This is so pretty!",
+                  "created_at": 2022-09-16 00:00:02
+                  "User": {
+                        "id": 3
+                        "username": "tyang2015",
+                        "profile_pic_url": "picture_of_me.jpeg" 
+                  },
+            }]
+      }
+    }
+    ```
+
 
 ### CREATE a post
-Require authentication: true
-Require authorization: true
 
-Request
-*Method: POST
-*URL: /api/posts
-*Headers: 
-	 * Content-Type: application/json
+* Require authentication: true
+* Require authorization: true
 
- ```json
+* Request
+  * Method: POST
+  * URL: /api/posts
+  * Headers: 
+    * Content-Type: application/json
+  * Body:
 
-Body: {
-        “post_url”: “picture1.jpeg”,
-        “City”: “LA”,
-        “State”: “CA”,
-        “Country”: “US”,
-        “Caption”: “nice landscape!”
-      }
-```
+    ```json
+    {
+      "post_url": "picture1.jpeg",
+      "city": "LA",
+      "state": "CA",
+      "country": "US",
+      "caption": "nice landscape!"
+    }
+    ```
 
-Response
-Status Code: 201
-*Headers: 
-	 * Content-Type: application/json
-Body: {
- 	  "id": 1,
-          "post_url": “picture1.jpeg”,
-          "owner_Id": 1,
-          "caption": "I am near the ocean! ",
-	  “City”: “LA”,
-	  “State”: “CA”,
-	  “Country”: “US”,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-}
+* Successful Response
+  * Status Code: 201
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+      "id": 1,
+      "post_url": "picture1.jpeg",
+      "owner_Id": 1,
+      "caption": "I am near the ocean!",
+      "city": "LA",
+      "state": "CA",
+      "country": "US",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" 
+    }
+    ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -361,48 +376,51 @@ Body: {
       "message": "Validation Error",
       "statusCode": 400,
       "errors": {
-        "post_url": "Image/Video upload is required",
+      "post_url": "Image/Video upload is required",
       }
     }
     ```
 
 ###UPDATE a post
-Require authentication: true
-Require authorization: true
 
-Request
-*Method: PATCH
-*URL: /api/posts/<int:postsId>
-*Headers: 
-	 * Content-Type: application/json
+* Require authentication: true
+* Require authorization: true
 
- ```json
-{
-        Body: {
-        “post_url”: “picture1.jpeg”,
-        “City”: “LA”,
-        “State”: “CA”,
-        “Country”: “US”,
-        “Caption”: “nice landscape!”
-        }
-}
-```
+* Request
+  * Method: PATCH
+  * URL: /api/posts/`<int:postsId>`
+  * Headers: 
+    * Content-Type: application/json
+  * Body:
 
-Response
-Status Code: 200
-*Headers: 
-	 * Content-Type: application/json
-Body: {
- 	  "id": 1,
-          "post_url": “picture1.jpeg”,
-          "owner_Id": 1,
-          "caption": "I am near the ocean! ",
-	  “City”: “LA”,
-	  “State”: “CA”,
-	  “Country”: “US”,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-}
+    ```json
+    {
+      "post_url": "picture1.jpeg",
+      "city": "LA",
+      "state": "CA",
+      "country": "US",
+      "caption": "nice landscape!"
+    }
+    ```
+* Response
+  * Status Code: 200
+  * Headers: 
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "post_url": "picture1.jpeg",
+      "owner_Id": 1,
+      "caption": "I am near the ocean!",
+      "city": "LA",
+      "state": "CA",
+      "country": "US",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" ,
+    }
+    ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -415,7 +433,7 @@ Body: {
       "message": "Validation Error",
       "statusCode": 400,
       "errors": {
-        "post_url": "Image/Video upload is required",
+            "post_url": "Image/Video upload is required",
       }
     }
     ```
@@ -432,14 +450,14 @@ Body: {
     }
     ```
 
-
-
 ### DELETE a post
-Require authentication: true
-Require authorization: true
- Request
+
+* Require authentication: true
+* Require authorization: true
+
+* Request
   * Method: DELETE
-  * URL: /api/posts/<int:postsid>
+  * URL: /api/posts/`<int:postsid>`
   * Body: none
 
 * Successful Response
@@ -468,45 +486,46 @@ Require authorization: true
     }
     ```
 
-
-
 ## Likes
+
 ### GET all Likes per post
 
-Require auth: true
-Require authorization: true
+* Require auth: true
+* Require authorization: true
 
-Request
-*Method: GET
-*URL: /api/posts/<int:postsid>/likes
-*Body: none
+* Request
+  * Method: GET
+  * URL: /api/posts/`<int:postsid>`/likes
+  * Body: none
 
-*Successful Response
-*Status Code: 200
-*Headers: Content-Type: application/json
-*Body: 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
 
- ```json
-{
+    ```json
+    {
       "num_likes": 20
-}
-```
+    }
+    ```
 
 ### POST a Like per post
 
-Require auth: true
+* Require auth: true
 
-Request
-*Method: POST
-*URL: /api/posts/<int:post_id>/likes
-*Body: none
-```json
-{
-“Id”: 1,
-“Post_id”: 1,
-“User_id”: 1
-}
-```
+* Request
+  * Method: POST
+  * URL: /api/posts/`<int:post_id>`/likes
+  * Body:
+
+    ```json
+    {
+      "Id": 1,
+      "Post_id": 1,
+      "User_id": 1
+    }
+    ```
 
 * Successful Response
   * Status Code: 200
@@ -525,13 +544,13 @@ Request
 
 ### DELETE a Like per post
 
-Require auth: true
-Require authorization: true
+* Require auth: true
+* Require authorization: true
 
-Request
-*Method: DELETE
-*URL: /api/posts/<int:postsid>/likes
-*Body: none
+* Request
+  * Method: DELETE
+  * URL: /api/posts/`<int:postsid>`/likes
+  * Body: none
 
 * Successful Response
   * Status Code: 200
@@ -546,45 +565,41 @@ Request
     }
     ```
 
-
 ## Comments
 
 ### Get all Comments by a Post’s ID
 
 Returns all the comments that belong to a post specified by id.
+Note* - User is the owner of the comment
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/posts/<int:postsid>/comments
+  * URL: /api/posts/`<int:postsid>`/comments
   * Body: none
 
 * Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-
-Note* - User is the owner of the comment
   * Body:
 
     ```json
     {
-      "Comments": [
-        {
-          "id": 1,
-          "postId": 1,
-          "userId": 1,
-          "content": "The actual review",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-          "User": {
+      "Comments": [{
             "id": 1,
-            "firstName": "John",
-            "lastName": "Smith",
-	“username”: “johnsmith”
-          }],
-        }
-      ]
+            "postId": 1,
+            "userId": 1,
+            "content": "The actual review",
+            "createdAt": "2021-11-19 20:39:36",
+            "updatedAt": "2021-11-19 20:39:36" ,
+            "User": {
+                  "id": 1,
+                  "firstName": "John",
+                  "lastName": "Smith",
+                  "username": "johnsmith"
+            }]
+      }]
     }
     ```
 
@@ -609,7 +624,7 @@ Create and return a new comment for a post specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/posts/<int:postsid>/comments
+  * URL: /api/posts/`<int:postsid>`/comments
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -628,18 +643,18 @@ Create and return a new comment for a post specified by id.
 
     ```json
     {
-          "id": 1,
-          "postId": 1,
-          "userId": 1,
-          "content": "Nice pic!",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-          "User": {
+      "id": 1,
+      "postId": 1,
+      "userId": 1,
+      "content": "Nice pic!",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" ,
+      "User": {
             "id": 1,
             "firstName": "John",
             "lastName": "Smith",
-            “username”: “johnsmith”
-        },
+            "username": "johnsmith"
+      },
     }
     ```
 
@@ -678,9 +693,10 @@ Update an existing comment.
 
 * Require Authentication: true
 * Require proper authorization: Comment must belong to the current user
+
 * Request
   * Method: PUT
-  * URL: /api/posts/<int:postsid>/comments
+  * URL: /api/posts/`<int:postsid>`/comments
   * Body:
 
     ```json
@@ -697,18 +713,18 @@ Update an existing comment.
 
     ```json
     {
-          "id": 1,
-          "postId": 1,
-          "userId": 1,
-          "content": "Ugly Pic",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-          "User": {
+      "id": 1,
+      "postId": 1,
+      "userId": 1,
+      "content": "Ugly Pic",
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" ,
+      "User": {
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	    “username”: “johnsmith”
-        },
+	    "username": "johnsmith"
+      },
     }
     ```
 
@@ -733,9 +749,10 @@ Delete an existing Comment.
 
 * Require Authentication: true
 * Require proper authorization: Comment must belong to the current user
+
 * Request
   * Method: DELETE
-  * URL: /api/posts/<int:postsid>/comments/<int:commentsid>
+  * URL: /api/posts/`<int:postsid>`/comments/`<int:commentsid>`
   * Body: none
 
 * Successful Response
@@ -772,6 +789,7 @@ Delete an existing Comment.
 ### Get users that current user is following
 
 Returns a dictionary of the people you are following.
+Note* - the first ‘id’ is referring to the logged in User’s id
 
 * Require Authentication: true
 * Request
@@ -783,22 +801,19 @@ Returns a dictionary of the people you are following.
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-
-Note* - the first ‘id’ is referring to the logged in User’s id
   * Body:
 
     ```json
     {
-        {
-          "id": 1,
-          "following_users": [{
+      "id": 1,
+      "following_users": [{
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	    “username”: “johnsmith”
+	    "username": "johnsmith"
           }],
-	“count”: <count of all the following>
-        }
+      "count": 55
+      }
     }
     ```
 
@@ -819,16 +834,15 @@ Note* - the first ‘id’ is referring to the logged in User’s id
 ### Add Following
 
 Users can follow other users
+Note* User followers is the logged in User. User Following is the person I want to follow
 
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/user/<int:userId>/following
+  * URL: /api/user/`<int:userId>`/following
   * Headers:
     * Content-Type: application/json
   * Body:
-
-Note* User followers is the logged in User. User Following is the person I want to follow
 
     ```json
     {
@@ -845,16 +859,14 @@ Note* User followers is the logged in User. User Following is the person I want 
 
     ```json
     {
-        {
-          "id": 1,
-          "following_users": [{
+      "id": 1,
+      "following_users": [{
             "id": 1,
             "firstName": "John",
             "lastName": "Smith"
-	    “username”: “johnsmith”
-          }],
-	“count”: <count of all the following>
-        }
+            "username": "johnsmith"
+      }],
+      "count": 55
     }
     ```
 
@@ -878,9 +890,10 @@ Remove / Unfollow a user
 
 * Require Authentication: true
 * Require proper authorization: User must belong to the current user
+
 * Request
   * Method: DELETE
-  * URL: /api/user/<int:userid>/following
+  * URL: /api/user/`<int:userid>`/following
   * Body: none
 
 * Successful Response
