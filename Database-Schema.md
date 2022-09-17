@@ -56,7 +56,6 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
 | post_id     | integer      | not null, foreign key              |
 | user_id  | integer     | not null, foreign key              |
 
