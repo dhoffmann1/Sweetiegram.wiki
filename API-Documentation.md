@@ -376,7 +376,7 @@ user's information.
       "message": "Validation Error",
       "statusCode": 400,
       "errors": {
-      "post_url": "Image/Video upload is required",
+            "post_url": "Image/Video upload is required",
       }
     }
     ```
