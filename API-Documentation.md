@@ -522,8 +522,8 @@ user's information.
     ```json
     {
       "Id": 1,
-      "Post_id": 1,
-      "User_id": 1
+      "post_id": 1,
+      "user_id": 1
     }
     ```
 
