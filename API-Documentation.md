@@ -193,7 +193,7 @@ user's information.
 
 * Request
   * Method: GET
-  * URL: /api/users/`<int:userid>`
+  * URL: /api/users/`<int:userid>`/profile
   * Body: none
 
 * Successful Response
