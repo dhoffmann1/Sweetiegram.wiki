@@ -381,7 +381,7 @@ user's information.
     }
     ```
 
-###UPDATE a post
+### UPDATE a post
 
 * Require authentication: true
 * Require authorization: true
@@ -510,7 +510,7 @@ user's information.
     }
     ```
 
-### POST a Like per post
+### CREATE a Like per post
 
 * Require auth: true
 
