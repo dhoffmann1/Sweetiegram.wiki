@@ -34,7 +34,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/session
+  * URL: /api/auth/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -101,7 +101,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/users
+  * URL: /api/users/signup
   * Headers:
     * Content-Type: application/json
   * Body:
