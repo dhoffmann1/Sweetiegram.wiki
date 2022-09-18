@@ -41,8 +41,8 @@ information.
 
     ```json
     {
-      "credential": "john.smith@gmail.com",
-      "password": "secret password"
+      "email": "user1@gmail.com",
+      "password": "password"
     }
     ```
 
