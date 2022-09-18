@@ -373,10 +373,9 @@ user's information.
 
     ```json
     {
-      "message": "Validation Error",
-      "statusCode": 400,
+ 
       "errors": {
-            "post_url": "Image/Video upload is required",
+            "post_url":['Please enter a valid url link ','Video url is invalid.', 'Image url format must be "bmp", "png", or "jpeg."' ],
       }
     }
     ```
