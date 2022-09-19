@@ -339,6 +339,18 @@ user's information.
       }
     }
     ```
+* Error response: Couldn't find a Post with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Post couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 
 ### CREATE a post
