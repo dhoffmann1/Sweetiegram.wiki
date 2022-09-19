@@ -351,6 +351,18 @@ user's information.
     }
     ```
 
+* Error response: Can't view a post by someone you're not following
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "You must follow them in order to view their post",
+    }
+    ```
+
 
 ### CREATE a post
 
