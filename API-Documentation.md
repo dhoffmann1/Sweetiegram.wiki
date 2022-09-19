@@ -584,7 +584,17 @@ user's information.
       "statusCode": 200 
     }
     ```
+* Error response: Already liked post
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
+    ```json
+    {
+      "message": "User already liked post",
+    }
+    ```
 
 
 ### DELETE a Like per post
