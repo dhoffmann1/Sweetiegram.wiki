@@ -418,6 +418,12 @@ user's information.
       "country": "US",
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36" ,
+      "user": {
+        "firstName": "Pikachu",
+        "id": 3,
+        "lastName": "de los Rios",
+        "username": "detective_pikachu"
+      }
     }
     ```
 
