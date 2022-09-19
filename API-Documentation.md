@@ -394,11 +394,11 @@ user's information.
 
     ```json
     {
-      "post_url": "picture1.jpeg",
+      "post_url": "newpic.jpeg",
       "city": "LA",
       "state": "CA",
       "country": "US",
-      "caption": "nice landscape!"
+      "caption": "nice landscape! EDITED"
     }
     ```
 * Response
@@ -410,12 +410,14 @@ user's information.
     ```json
     {
       "id": 1,
-      "post_url": "picture1.jpeg",
+      "post_url": "newpic.jpeg",
       "owner_Id": 1,
-      "caption": "I am near the ocean!",
+      "caption": "nice landscape! EDITED",
       "city": "LA",
       "state": "CA",
       "country": "US",
+      "comments": ["awesome view!"],
+      "numLikes": 4,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36" ,
       "user": {
@@ -435,10 +437,8 @@ user's information.
 
     ```json
     {
-      "message": "Validation Error",
-      "statusCode": 400,
       "errors": {
-            "post_url": "Image/Video upload is required",
+            "post_url":['Please enter a valid url link ','Video url is invalid.', 'Image url format must be "bmp", "png", or "jpeg."' ],
       }
     }
     ```
@@ -451,7 +451,7 @@ user's information.
     ```json
     {
       "message": "Post couldn't be found",
-      "statusCode": 404
+
     }
     ```
 
