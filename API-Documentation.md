@@ -799,7 +799,7 @@ Note* - the first ‘id’ is referring to the logged in User’s id
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/user/current/following
+  * URL: /api/user/<int:id>/following
   * Body: none
 
 * Successful Response
