@@ -348,7 +348,6 @@ user's information.
     ```json
     {
       "message": "Post couldn't be found",
-      "statusCode": 404
     }
     ```
 
@@ -517,7 +516,6 @@ user's information.
     ```json
     {
       "message": "Post couldn't be found",
-      "statusCode": 404
     }
     ```
 
@@ -647,7 +645,6 @@ Note* - User is the owner of the comment
     ```json
     {
       "message": "Post couldn't be found",
-      "statusCode": 404
     }
     ```
 
