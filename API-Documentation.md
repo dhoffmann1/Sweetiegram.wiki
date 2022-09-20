@@ -266,7 +266,7 @@ user's information.
 
     ```json
     {
-      "Posts": [{
+      posts": [{
             "id": 1,
             "post_url": "picture1.jpeg",
             "owner_Id": 1,
@@ -380,7 +380,7 @@ user's information.
   * Body: 
     ```json
     {
-      "Posts": [{
+      "posts": [{
             "id": 1,
             "post_url": "picture1.jpeg",
             "owner_Id": 1,
