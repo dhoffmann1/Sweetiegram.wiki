@@ -363,6 +363,53 @@ user's information.
     }
     ```
 
+### GET user posts by USER's id
+
+* Require authentication: true
+* Request
+  * Method: get
+  * URL: /api/posts/profile
+  * Headers: 
+	 * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+{
+      "Posts": [{
+            "id": 1,
+            "post_url": "picture1.jpeg",
+            "owner_Id": 1,
+            "caption": "I am near the ocean!",
+            "City": "LA",
+            "State": "CA",
+            "Country": "US",
+            "createdAt": "2021-11-19 20:39:36",
+            "updatedAt": "2021-11-19 20:39:36",
+            "numLikes": 20,
+            "User": {
+                  "id": 1,
+                  "firstName": "John",
+                  "lastName": "Smith",
+                  "Username": "johnsmith01"
+            }, 
+            "Comments": [{
+                  "Id": 2,
+                  "Content": "nice picture!",
+                  "Created_at": "2021-11-19 20:39:36",
+                  "User": {
+                        "Id": 2,
+                        "Username": "tyang2015",
+                        "Profile_pic_url": "picture_of_me.jpeg"
+                  }
+            }]
+      }]    
+    }
+    ```
 
 ### CREATE a post
 
