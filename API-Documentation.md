@@ -379,7 +379,7 @@ user's information.
     * Content-Type: application/json
   * Body: 
     ```json
-{
+    {
       "Posts": [{
             "id": 1,
             "post_url": "picture1.jpeg",
