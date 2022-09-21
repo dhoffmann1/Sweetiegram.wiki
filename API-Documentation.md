@@ -368,7 +368,7 @@ user's information.
 * Require authentication: true
 * Request
   * Method: get
-  * URL: /api/posts/profile
+  * URL: /api/users/<int:user_id>/posts
   * Headers: 
 	 * Content-Type: application/json
   * Body: none
