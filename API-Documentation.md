@@ -410,6 +410,18 @@ user's information.
       }]    
     }
     ```
+* Error response: Couldn't find a User with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+
+    }
+    ```
 
 ### CREATE a post
 
