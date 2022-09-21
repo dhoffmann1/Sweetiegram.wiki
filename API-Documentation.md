@@ -469,74 +469,22 @@ user's information.
 
     }
     ```
-### CREATE a post (First Step - post url)
+
+### CREATE a post 
 
 * Require authentication: true
 * Require authorization: true
 
 * Request
   * Method: POST
-  * URL: /api/posts/first_step
+  * URL: /api/posts/
   * Headers: 
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "post_url": "picture1.jpeg",
-    }
-    ```
-
-* Successful Response
-  * Status Code: 201
-  * Headers: 
-    * Content-Type: application/json
-  * Body: 
-
-    ```json
-    {
-      "id": 1,
-      "post_url": "picture1.jpeg",
-      "owner_Id": 1,
-      "caption": "I am near the ocean!",
-      "city": "LA",
-      "state": "CA",
-      "country": "US",
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36" 
-    }
-    ```
-
-* Error Response: Body validation error
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
- 
-      "errors": {
-            "post_url":['Please enter a valid url link ','Video url is invalid.', 'Image url format must be "bmp", "png", or "jpeg."' ],
-      }
-    }
-    ```
-
-
-### CREATE a post (2nd step - caption, city, state, country)
-
-* Require authentication: true
-* Require authorization: true
-
-* Request
-  * Method: POST
-  * URL: /api/posts/second_step
-  * Headers: 
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
+      "post_url": "cupcake1.jpg"
       "city": "LA",
       "state": "CA",
       "country": "US",
@@ -553,7 +501,7 @@ user's information.
     ```json
     {
       "id": 1,
-      "post_url": "picture1.jpeg",
+      "post_url": "cupcake1.jpg",
       "owner_Id": 1,
       "caption": "I am near the ocean!",
       "city": "LA",
