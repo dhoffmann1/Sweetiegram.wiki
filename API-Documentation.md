@@ -541,7 +541,6 @@ user's information.
 
     ```json
     {
-      "post_url": "newpic.jpeg",
       "city": "LA",
       "state": "CA",
       "country": "US",
