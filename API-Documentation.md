@@ -533,7 +533,7 @@ user's information.
 * Require authorization: true
 
 * Request
-  * Method: PATCH
+  * Method: PUT
   * URL: /api/posts/`<int:postsId>`
   * Headers: 
     * Content-Type: application/json
