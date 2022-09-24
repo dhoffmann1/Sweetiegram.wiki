@@ -1,6 +1,6 @@
 ### heroku live-site: [sweetiegram.herokuapp.com](http://sweetiegram.herokuapp.com/)
 
-## All endpoints that require proper authorization
+### All endpoints that require proper authorization
 
 All endpoints that require authentication and the current user does not have the
 correct role(s) or permission(s).
@@ -204,6 +204,34 @@ user's information.
 
 
 ----------------------------------------------------------------------------
+### GET all users 
+
+* Require authorization: true
+
+* Request
+  * Method: GET
+  * URL: /api/users/profile
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    [
+      "user": {
+            "id": 1,
+            "Profile_pic_url": "picture_of_me.jpeg",
+            "firstName": "John",
+            "lastName": "Smith",
+            "Username": "johnsmith01"
+            
+      }, ...
+    ]
+    ```
+
 
 ### GET user detail by user id
 
