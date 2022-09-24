@@ -252,10 +252,10 @@ user's information.
     {
       "user": {
             "id": 1,
-            "profile_pic_url": "picture_of_me.jpeg",
+            "profilePicUrl": "picture_of_me.jpeg",
             "firstName": "John",
             "lastName": "Smith",
-            "Username": "johnsmith01"
+            "username": "johnsmith01"
             "numPosts": 115,
             "numFollowers": 54,
             "numFollowing":   101,
@@ -314,12 +314,12 @@ user's information.
             }, 
             "comments": [{
                   "Id": 2,
-                  "Content": "nice picture!",
-                  "Created_at": "2021-11-19 20:39:36",
+                  "content": "nice picture!",
+                  "createdAt": "2021-11-19 20:39:36",
                   "User": {
                         "Id": 2,
-                        "Username": "tyang2015",
-                        "Profile_pic_url": "picture_of_me.jpeg"
+                        "username": "tyang2015",
+                        "profilePicUrl": "picture_of_me.jpeg"
                   }
             }]
       }]    
@@ -347,22 +347,22 @@ user's information.
     {
       "post": {
             "id": 1,
-            "post _url": "picture1.jpeg",
-            "owner_id": 1,
+            "postUrl": "picture1.jpeg",
+            "ownerId": 1,
             "city": "LA",
             "state": "CA",
             "country": "US",
             "caption": "nice landscape!"
-            "created_at": "2022-09-16 00:00:01"
-            "num_likes": 20,
+            "createdAt": "2022-09-16 00:00:01"
+            "numLikes": 20,
             "Comments": [{
                   "id": 1,
                   "content": "This is so pretty!",
-                  "created_at": "2022-09-16 00:00:02"
+                  "createdAt": "2022-09-16 00:00:02"
                   "User": {
                         "id": 3
                         "username": "tyang2015",
-                        "profile_pic_url": "picture_of_me.jpeg" 
+                        "profilePicUrl": "picture_of_me.jpeg" 
                   },
             }]
       }
@@ -399,12 +399,12 @@ user's information.
     {
       "posts": [{
             "id": 1,
-            "post_url": "picture1.jpeg",
-            "owner_Id": 1,
+            "postUrl": "picture1.jpeg",
+            "ownerId": 1,
             "caption": "I am near the ocean!",
-            "City": "LA",
-            "State": "CA",
-            "Country": "US",
+            "city": "LA",
+            "state": "CA",
+            "country": "US",
             "createdAt": "2021-11-19 20:39:36",
             "updatedAt": "2021-11-19 20:39:36",
             "numLikes": 20,
@@ -424,7 +424,7 @@ user's information.
                   "userId": 4
                   "User": {
                         "Id": 2,
-                        "Username": "tyang2015",
+                        "username": "tyang2015",
                         "firstName": "tiff",
                         "lastName": "yang",
                         "profilePicUrl": "picture_of_me.jpeg",
@@ -549,7 +549,8 @@ user's information.
         "firstName": "Pikachu",
         "id": 3,
         "lastName": "de los Rios",
-        "username": "detective_pikachu"
+        "username": "detective_pikachu",  
+        "profilePicUrl": "picture_of_me.jpeg",
       }
     }
     ```
