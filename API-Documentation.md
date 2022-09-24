@@ -491,20 +491,6 @@ user's information.
     }
     ```
 
-* Error Response: Body validation error
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
- 
-      "errors": {
-            "caption":['caption must be no more than 500 characters'],
-      }
-    }
-    ```
 
 ### UPDATE a post
 
@@ -792,7 +778,8 @@ Create and return a new comment for a post specified by id.
             "id": 1,
             "firstName": "John",
             "lastName": "Smith",
-            "username": "johnsmith"
+            "username": "johnsmith",
+            "profilePicUrl": "pic.jpg"
       },
     }
     ```
@@ -861,8 +848,9 @@ Update an existing comment.
       "User": {
             "id": 1,
             "firstName": "John",
-            "lastName": "Smith"
-	    "username": "johnsmith"
+            "lastName": "Smith",
+	    "username": "johnsmith",
+            "profilePicUrl": "pic.jpg"
       },
     }
     ```
