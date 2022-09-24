@@ -228,7 +228,7 @@ user's information.
             "lastName": "Smith",
             "Username": "johnsmith01"
             
-      }, ...
+      }
     ]
     ```
 
@@ -275,7 +275,8 @@ user's information.
       }
     }
     ```
-
+----------------------------------------------------------------------------
+## Posts
 
 ### GET all Posts (for user)
 
@@ -618,7 +619,7 @@ user's information.
       "message": "Post couldn't be found",
     }
     ```
-
+----------------------------------------------------------------------------
 ## Likes
 
 ### GET all Likes per post
