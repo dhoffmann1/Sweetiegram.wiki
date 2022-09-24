@@ -210,7 +210,7 @@ user's information.
 
 * Request
   * Method: GET
-  * URL: /api/users/profile
+  * URL: /api/users/all
   * Body: none
 
 * Successful Response
@@ -220,16 +220,16 @@ user's information.
   * Body: 
 
     ```json
-    [
-      "user": {
+    {
+       "users": [{
             "id": 1,
             "Profile_pic_url": "picture_of_me.jpeg",
             "firstName": "John",
             "lastName": "Smith",
             "Username": "johnsmith01"
-            
-      }
-    ]
+  
+      }]
+    }
     ```
 
 
@@ -250,9 +250,9 @@ user's information.
 
     ```json
     {
-      "User": {
+      "user": {
             "id": 1,
-            "Profile_pic_url": "picture_of_me.jpeg",
+            "profile_pic_url": "picture_of_me.jpeg",
             "firstName": "John",
             "lastName": "Smith",
             "Username": "johnsmith01"
@@ -345,7 +345,7 @@ user's information.
 
     ```json
     {
-      "Post": {
+      "post": {
             "id": 1,
             "post _url": "picture1.jpeg",
             "owner_id": 1,
@@ -377,18 +377,6 @@ user's information.
     ```json
     {
       "message": "Post couldn't be found",
-    }
-    ```
-
-* Error response: Can't view a post by someone you're not following
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "You must follow them in order to view their post",
     }
     ```
 
