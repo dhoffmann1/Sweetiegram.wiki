@@ -297,22 +297,22 @@ user's information.
     {
       posts": [{
             "id": 1,
-            "post_url": "picture1.jpeg",
-            "owner_Id": 1,
+            "postUrl": "picture1.jpeg",
+            "ownerId": 1,
             "caption": "I am near the ocean!",
-            "City": "LA",
-            "State": "CA",
-            "Country": "US",
+            "city": "LA",
+            "state": "CA",
+            "country": "US",
             "createdAt": "2021-11-19 20:39:36",
             "updatedAt": "2021-11-19 20:39:36",
             "numLikes": 20,
-            "User": {
+            "user": {
                   "id": 1,
                   "firstName": "John",
                   "lastName": "Smith",
                   "Username": "johnsmith01"
             }, 
-            "Comments": [{
+            "comments": [{
                   "Id": 2,
                   "Content": "nice picture!",
                   "Created_at": "2021-11-19 20:39:36",
@@ -408,20 +408,27 @@ user's information.
             "createdAt": "2021-11-19 20:39:36",
             "updatedAt": "2021-11-19 20:39:36",
             "numLikes": 20,
-            "User": {
+            "user": {
                   "id": 1,
                   "firstName": "John",
                   "lastName": "Smith",
-                  "Username": "johnsmith01"
+                  "profilePicUrl": "https://cdn.britannica.com/86/192386-050-D7F3126D/Muhammad-Ali-American.jpg?w=400&h=300&c=crop",
+                  "username": "johnsmith01"
             }, 
-            "Comments": [{
-                  "Id": 2,
-                  "Content": "nice picture!",
-                  "Created_at": "2021-11-19 20:39:36",
+            "comments": [{
+                  "id": 2,
+                  "content": "nice picture!",
+                  "createdAt": "2021-11-19 20:39:36",
+                  "postId": 6,
+                  "updatedAt": "Thu, 22 Sep 2022 19:55:13 GMT",
+                  "userId": 4
                   "User": {
                         "Id": 2,
                         "Username": "tyang2015",
-                        "Profile_pic_url": "picture_of_me.jpeg"
+                        "firstName": "tiff",
+                        "lastName": "yang",
+                        "profilePicUrl": "picture_of_me.jpeg",
+                        
                   }
             }]
       }]    
@@ -449,14 +456,14 @@ user's information.
 
 * Request
   * Method: POST
-  * URL: /api/posts/
+  * URL: /api/posts
   * Headers: 
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "post_url": "cupcake1.jpg"
+      "postUrl": "cupcake1.jpg"
       "city": "LA",
       "state": "CA",
       "country": "US",
@@ -473,8 +480,8 @@ user's information.
     ```json
     {
       "id": 1,
-      "post_url": "cupcake1.jpg",
-      "owner_Id": 1,
+      "postUrl": "cupcake1.jpg",
+      "ownerId": 1,
       "caption": "I am near the ocean!",
       "city": "LA",
       "state": "CA",
@@ -628,7 +635,7 @@ user's information.
 
     ```json
     {
-      "num_likes": 20
+      "numLikes": 20
     }
     ```
 
@@ -643,9 +650,9 @@ user's information.
 
     ```json
     {
-      "Id": 1,
-      "post_id": 1,
-      "user_id": 1
+      "id": 1,
+      "postId": 1,
+      "userId": 1
     }
     ```
 
